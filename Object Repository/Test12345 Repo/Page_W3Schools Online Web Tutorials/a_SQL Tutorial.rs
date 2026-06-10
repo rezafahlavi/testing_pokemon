@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>a_SQL Tutorial</name>
+   <tag></tag>
+   <elementGuidId>46988199-4e0b-45b1-bb99-9a2aee2c6a88</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>[title=&quot;SQL\ Tutorial&quot;]</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@title = 'SQL Tutorial']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:role=link[name=&quot;SQL&quot;s]</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>a</value>
+      <webElementGuid>664b92e2-bffd-43a1-bf1b-b72f5b595036</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>href</name>
+      <type>Main</type>
+      <value>/sql/default.asp</value>
+      <webElementGuid>4ef2fbb1-735d-4bdf-aebb-87f5306ba184</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>ga-nav</value>
+      <webElementGuid>02ca2645-36bd-404f-8ba8-ca579f5b2f8a</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>title</name>
+      <type>Main</type>
+      <value>SQL Tutorial</value>
+      <webElementGuid>359f5393-41b8-4496-a4c1-5bf1a610afd7</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>SQL</value>
+      <webElementGuid>45d7b899-f8f3-4f96-8937-19f511b23a2e</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-f78c7a9e54ef0ce1f1d008d5d404c9b3</value>
+      <webElementGuid>0a1664f1-077d-425b-932c-f3f5339819d2</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@title = 'SQL Tutorial']</value>
+      <webElementGuid>d81541ea-df65-4c1b-9980-9853f18cc87d</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@title = 'SQL Tutorial']</value>
+      <webElementGuid>c13c0039-0012-4fc1-a467-072792d6c2e6</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//a[@href = '/sql/default.asp' and @title = 'SQL Tutorial' and (text() = 'SQL' or . = 'SQL')]</value>
+      <webElementGuid>e98337e5-8aa7-421c-bb57-a5c5dc4768f1</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>
